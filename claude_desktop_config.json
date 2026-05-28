@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ADLS2MCP": {
+      "command": "uv.EXE",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "Location\\to your script\\adls_mcp_server.py"
+      ]
+    }
+  }
+}
